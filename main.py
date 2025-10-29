@@ -8,6 +8,7 @@ from langchain.tools import tool
 
 load_dotenv()
 
+
 GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY")
 
 
@@ -45,4 +46,5 @@ final_response = model_with_tools.invoke(messages)
 print(final_response.text)
 
 response = llm.invoke("Create a picture of a cat")
+
 print(response.content_blocks)
